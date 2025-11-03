@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.3.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.3.1/core.js"></script>
+    <title>Student Grade Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightskyblue;
+            margin: 0;
+        }
+
+        .header {
+            background-color: violet;
+            padding: 15px;
+            text-align: center;
+            color: #e6ffe6;
+        }
+
+        .container {
+            width: 50%;
+            margin: 30px auto;
+            background: lightpink;
+            padding: 25px;
+            border-radius: 10px;
+            color: #c7ffcf;
+        }
+
+        h3 {
+            margin-top: 15px;
+        }
+
+        .row {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            border-radius: 6px;
+            border: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #2d7a57;
+            color: white;
+            font-size: 16px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: wheat;
+        }
+
+        #output {
+            background: #e6fff1;
+            color: black;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 6px;
+            font-size: 18px;
+            border-left: 6px solid lightskyblue;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h2>Student Grade Calculator</h2>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <input type="text" id="firstName" placeholder="First Name">
+            <input type="text" id="lastName" placeholder="Last Name">
+        </div>
+
+        <h3>Enter your grades:</h3>
+
+        <div class="row">
+            <input type="number" id="science" placeholder="Science">
+            <input type="number" id="math" placeholder="Math">
+        </div>
+
+        <div class="row">
+            <input type="number" id="english" placeholder="English">
+            <input type="number" id="filipino" placeholder="Filipino">
+        </div>
+
+        <div class="row">
+            <input type="number" id="ict" placeholder="ICT">
+            <input type="number" id="pe" placeholder="PE">
+        </div>
+
+        <button py-click="calculate_gwa">Calculate GWA</button>
+
+        <div id="output"></div>
+    </div>
+
+    <script type="py" src="main.py"></script>
+</body>
+</html>
